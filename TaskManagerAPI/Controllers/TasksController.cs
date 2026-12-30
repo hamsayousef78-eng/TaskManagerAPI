@@ -55,7 +55,7 @@ namespace TaskManagerAPI.Controllers
             }
             return NoContent();
         }
-
+        [HttpDelete("{id}")]
         public IActionResult deleteTask(int id)
         {
             var userId = User.FindFirstValue(ClaimTypes.NameIdentifier)!;

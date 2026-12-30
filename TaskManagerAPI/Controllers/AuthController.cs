@@ -23,6 +23,7 @@ namespace TaskManagerAPI.Controllers
         [HttpPost("register")]
         public async Task<IActionResult> Register(RegisterDto dto)
         {
+         
             //انشاء المستخدم الجديد
             var user = new ApplicationUser
             {
